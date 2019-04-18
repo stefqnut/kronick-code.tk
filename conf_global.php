@@ -36,3 +36,5 @@ $INFO = array(
     'smtp_pass'        => 'KronickMail2021#',
     'smtp_protocol'    => 'tls'
 );
+
+<!-- update: 2019 maintenance -->
