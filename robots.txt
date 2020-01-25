@@ -10,3 +10,5 @@ Disallow: /*?do=getLastComment
 Disallow: /*?do=findComment
 Disallow: /search/
 Sitemap: https://www.kronick.tk/sitemap.php
+
+<!-- update: 2020 maintenance -->
