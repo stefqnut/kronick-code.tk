@@ -1,0 +1,16 @@
+# Invision Community Suite Git Ignore
+conf_global.php.bak
+datastore/*
+!datastore/index.html
+uploads/*
+!uploads/css_built_15/
+!uploads/css_built_6/
+!uploads/javascript_*/
+!uploads/monthly_2021_07/
+!uploads/set_resources_15/
+!uploads/set_resources_6/
+!uploads/index.html
+system/
+vendor/
+*.log
+.DS_Store
