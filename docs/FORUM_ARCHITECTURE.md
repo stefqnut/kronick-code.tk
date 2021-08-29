@@ -1,0 +1,1 @@
+# Kronick Code Architecture Stack
