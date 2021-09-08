@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /applications/
+Disallow: /plugins/
+Disallow: /datastore/
+Disallow: /system/
+Disallow: /profile/*/
+Disallow: /*?do=getNewComment
+Disallow: /*?do=getLastComment
+Disallow: /*?do=findComment
+Disallow: /search/
+Sitemap: https://www.kronick.tk/sitemap.php
