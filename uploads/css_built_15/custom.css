@@ -1,0 +1,15 @@
+/* Kronick Code Dark Theme v1.0 */
+:root {
+    --kc-bg-main: #15181e;
+    --kc-bg-card: #24242c;
+    --kc-bg-elevated: #1e2028;
+    --kc-border: #3d3d4d;
+    --kc-accent: #0099ff;
+    --kc-accent-hover: #38bdf8;
+    --kc-text-primary: #e2e8f0;
+    --kc-text-secondary: #94a3b8;
+}
+body { background-color: var(--kc-bg-main) !important; color: var(--kc-text-primary) !important; font-family: 'Inter', sans-serif !important; }
+.ipsType_sectionTitle { background: linear-gradient(90deg, #2a2c36 0%, #20222a 100%) !important; color: #fff !important; font-weight: 700 !important; padding: 14px 20px !important; border-radius: 8px 8px 0 0; }
+.ipsDataItem_title a { color: #f1f5f9 !important; font-weight: 600; }
+.ipsDataItem_title a:hover { color: var(--kc-accent-hover) !important; }
